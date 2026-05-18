@@ -1,0 +1,19 @@
+{
+  "name": "addu-marketplace",
+  "owner": {
+    "name": "Addu.ru",
+    "email": "sales@addu.ru"
+  },
+  "plugins": [
+    {
+      "name": "addu-152fz-toolkit",
+      "source": ".",
+      "description": "Конвейер инструментов Addu для работ по 152-ФЗ: аудит сайта (audit), анкета клиенту (intake), выпуск пакета документов и ТЗ разработчику (generate).",
+      "version": "1.0.0",
+      "author": {
+        "name": "Addu.ru",
+        "email": "sales@addu.ru"
+      }
+    }
+  ]
+}
